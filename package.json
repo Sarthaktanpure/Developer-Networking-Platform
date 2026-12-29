@@ -1,0 +1,13 @@
+{
+  "name": "developer-networking-platform",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Sarthak Tanpure",
+  "scripts": {
+    "dev": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed",
+    "start": "npm --prefix backend start"
+  }
+}
